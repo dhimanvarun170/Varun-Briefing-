@@ -2,7 +2,9 @@
   "date": "2026-12-04",
   "triggered": {
     "NQ": [],
-    "DXY": [],
+    "DXY": [
+      "Prior Day Low"
+    ],
     "GOLD_FUT": [
       "Prior Day Low"
     ],
@@ -13,7 +15,8 @@
     "SILVER_SPOT": [],
     "OIL_FUT": [],
     "EURUSD": [
-      "Prior Day Low"
+      "Prior Day Low",
+      "Prior Day High"
     ],
     "GBPUSD": [],
     "USDJPY": [
@@ -23,8 +26,9 @@
     "US10Y_YIELD": [],
     "US10Y_NOTE_FUT": [],
     "US2Y_YIELD": [
-      "Prior Month Low"
+      "Prior Month Low",
+      "Prior Day Low"
     ]
   },
-  "last_heartbeat_utc": "2026-12-04T08:17:52.396111+00:00"
+  "last_heartbeat_utc": "2026-12-04T17:15:08.041480+00:00"
 }
