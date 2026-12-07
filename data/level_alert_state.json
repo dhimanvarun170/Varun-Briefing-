@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "triggered": {
     "NQ": [],
     "DXY": [],
@@ -17,8 +17,9 @@
     ],
     "US10Y_NOTE_FUT": [],
     "US2Y_YIELD": [
-      "Prior Day Low"
+      "Prior Day Low",
+      "Prior Week Low"
     ]
   },
-  "last_heartbeat_utc": "2026-12-06T20:56:35.068945+00:00"
+  "last_heartbeat_utc": "2026-12-07T02:19:53.355547+00:00"
 }
