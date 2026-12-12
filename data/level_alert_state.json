@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "triggered": {
     "NQ": [],
     "DXY": [],
@@ -14,22 +14,15 @@
     "GBPUSD": [
       "Prior Week Low"
     ],
-    "USDJPY": [
-      "Prior Day High"
-    ],
-    "BTC": [
-      "Prior Day Low"
-    ],
-    "US10Y_YIELD": [
-      "Prior Day Low"
-    ],
+    "USDJPY": [],
+    "BTC": [],
+    "US10Y_YIELD": [],
     "US10Y_NOTE_FUT": [
-      "Prior Week High",
-      "Prior Day High"
+      "Prior Week High"
     ],
     "US2Y_YIELD": [
       "Prior Day Low"
     ]
   },
-  "last_heartbeat_utc": "2026-12-11T21:27:28.472578+00:00"
+  "last_heartbeat_utc": "2026-12-12T11:23:46.959565+00:00"
 }
