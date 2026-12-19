@@ -9,9 +9,12 @@
     "SILVER_SPOT": [],
     "OIL_FUT": [],
     "EURUSD": [
+      "Prior Day Low",
+      "Prior Week Low"
+    ],
+    "GBPUSD": [
       "Prior Day Low"
     ],
-    "GBPUSD": [],
     "USDJPY": [
       "Prior Week High"
     ],
@@ -22,5 +25,5 @@
     ],
     "US2Y_YIELD": []
   },
-  "last_heartbeat_utc": "2026-12-19T02:29:43.134081+00:00"
+  "last_heartbeat_utc": "2026-12-19T08:28:02.684931+00:00"
 }
