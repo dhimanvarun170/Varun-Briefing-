@@ -2,7 +2,9 @@
   "date": "2026-12-20",
   "triggered": {
     "NQ": [],
-    "DXY": [],
+    "DXY": [
+      "Prior Day High"
+    ],
     "GOLD_FUT": [],
     "GOLD_SPOT": [],
     "SILVER_FUT": [],
@@ -16,7 +18,8 @@
       "Prior Day Low"
     ],
     "USDJPY": [
-      "Prior Week High"
+      "Prior Week High",
+      "Prior Day High"
     ],
     "BTC": [],
     "US10Y_YIELD": [],
@@ -25,5 +28,5 @@
     ],
     "US2Y_YIELD": []
   },
-  "last_heartbeat_utc": "2026-12-20T19:48:58.216264+00:00"
+  "last_heartbeat_utc": "2026-12-20T23:05:45.759333+00:00"
 }
