@@ -22,7 +22,9 @@
     "BTC": [],
     "US10Y_YIELD": [],
     "US10Y_NOTE_FUT": [],
-    "US2Y_YIELD": []
+    "US2Y_YIELD": [
+      "Prior Month Low"
+    ]
   },
-  "last_heartbeat_utc": "2026-12-21T08:53:56.227775+00:00"
+  "last_heartbeat_utc": "2026-12-21T18:39:24.255155+00:00"
 }
