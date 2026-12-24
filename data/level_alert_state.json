@@ -16,8 +16,12 @@
     "OIL_FUT": [
       "Prior Day Low"
     ],
-    "EURUSD": [],
-    "GBPUSD": [],
+    "EURUSD": [
+      "Prior Day High"
+    ],
+    "GBPUSD": [
+      "Prior Day High"
+    ],
     "USDJPY": [
       "Prior Day High"
     ],
@@ -32,5 +36,5 @@
       "Prior Month Low"
     ]
   },
-  "last_heartbeat_utc": "2026-12-24T07:04:14.828476+00:00"
+  "last_heartbeat_utc": "2026-12-24T14:51:00.462000+00:00"
 }
