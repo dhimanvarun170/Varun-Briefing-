@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "triggered": {
     "NQ": [],
     "DXY": [],
@@ -8,17 +8,17 @@
     "SILVER_FUT": [],
     "SILVER_SPOT": [],
     "OIL_FUT": [],
-    "EURUSD": [
-      "Prior Day High"
-    ],
+    "EURUSD": [],
     "GBPUSD": [],
     "USDJPY": [],
-    "BTC": [],
+    "BTC": [
+      "Prior Day Low"
+    ],
     "US10Y_YIELD": [],
-    "US10Y_NOTE_FUT": [],
-    "US2Y_YIELD": [
-      "Prior Month Low"
-    ]
+    "US10Y_NOTE_FUT": [
+      "Prior Day High"
+    ],
+    "US2Y_YIELD": []
   },
-  "last_heartbeat_utc": "2026-12-27T22:47:34.154517+00:00"
+  "last_heartbeat_utc": "2026-12-28T02:41:12.414077+00:00"
 }
