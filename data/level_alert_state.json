@@ -16,7 +16,9 @@
     ],
     "USDJPY": [],
     "BTC": [],
-    "US10Y_YIELD": [],
+    "US10Y_YIELD": [
+      "Prior Day Low"
+    ],
     "US10Y_NOTE_FUT": [
       "Prior Day Low"
     ],
@@ -24,5 +26,5 @@
       "Prior Month Low"
     ]
   },
-  "last_heartbeat_utc": "2026-12-30T15:30:06.016890+00:00"
+  "last_heartbeat_utc": "2026-12-30T21:35:24.516865+00:00"
 }
