@@ -2,7 +2,9 @@
   "date": "2026-12-30",
   "triggered": {
     "NQ": [],
-    "DXY": [],
+    "DXY": [
+      "Prior Day High"
+    ],
     "GOLD_FUT": [],
     "GOLD_SPOT": [],
     "SILVER_FUT": [],
@@ -22,5 +24,5 @@
       "Prior Month Low"
     ]
   },
-  "last_heartbeat_utc": "2026-12-30T00:40:56.806818+00:00"
+  "last_heartbeat_utc": "2026-12-30T07:19:55.479143+00:00"
 }
