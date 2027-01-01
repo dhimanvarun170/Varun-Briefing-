@@ -1,36 +1,29 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "triggered": {
     "NQ": [],
     "DXY": [],
-    "GOLD_FUT": [
-      "Prior Day High",
-      "Prior Week Low"
-    ],
-    "GOLD_SPOT": [
-      "Prior Day High",
-      "Prior Week Low"
-    ],
+    "GOLD_FUT": [],
+    "GOLD_SPOT": [],
     "SILVER_FUT": [],
     "SILVER_SPOT": [],
     "OIL_FUT": [],
     "EURUSD": [
-      "Prior Day Low"
+      "Prior Day Low",
+      "Prior Month Low"
     ],
     "GBPUSD": [
-      "Prior Day Low"
+      "Prior Day Low",
+      "Prior Month Low"
     ],
     "USDJPY": [
-      "Prior Day High"
+      "Prior Day High",
+      "Prior Month High"
     ],
     "BTC": [],
-    "US10Y_YIELD": [
-      "Prior Day Low"
-    ],
+    "US10Y_YIELD": [],
     "US10Y_NOTE_FUT": [],
-    "US2Y_YIELD": [
-      "Prior Month Low"
-    ]
+    "US2Y_YIELD": []
   },
-  "last_heartbeat_utc": "2026-12-31T22:41:26.792605+00:00"
+  "last_heartbeat_utc": "2027-01-01T03:16:49.959687+00:00"
 }
